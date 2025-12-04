@@ -1,0 +1,1 @@
+This is an example program to show the use of mutation testing tool "Major Mutation Framework"
